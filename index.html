@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f3ee">
+  <title>Генератор случайных чисел</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <a class="brand" href="#" aria-label="Генератор чисел — главная">
+      <span class="mark">N</span>
+      <span>Числовой инструмент</span>
+    </a>
+  </header>
+
+  <section class="intro">
+    <h1>Генератор случайных чисел</h1>
+    <p class="lead">Выберите диапазон — остальное сделает генератор.</p>
+  </section>
+
+  <div class="grid">
+    <section class="generator" aria-label="Генератор случайных чисел">
+      <div class="heading">
+        <h2>Диапазон значений</h2>
+      </div>
+
+      <div class="fields">
+        <label>Минимум
+          <input id="min" type="number" value="1" step="1" inputmode="numeric">
+        </label>
+        <span class="dash" aria-hidden="true">—</span>
+        <label>Максимум
+          <input id="max" type="number" value="100" step="1" inputmode="numeric">
+        </label>
+      </div>
+
+      <div class="output-head">
+        <span>Результат</span>
+        <span>Одно целое число</span>
+      </div>
+      <div class="result" id="result" aria-live="polite">—</div>
+
+      <button id="generate" type="button">Сгенерировать число</button>
+      <p class="error" id="error" role="alert"></p>
+    </section>
+
+    <aside class="info">
+      <h2>Как пользоваться</h2>
+      <p>Введите нижнюю и верхнюю границы диапазона. Оба значения включаются в возможный результат.</p>
+      <hr>
+      
+      <div class="example">
+        <span>Пример диапазона</span>
+        <b>1 <i>—</i> 100</b>
+      </div>
+    </aside>
+  </div>
+
+  <footer>
+    <span>Генератор случайных чисел</span>
+  </footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
